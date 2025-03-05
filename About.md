@@ -4,7 +4,7 @@ Welcome to the Project About page
 * Documentation of the project 
 
 **Getting Started**
-[Start](https://www.pesu.edu)
+[Start](https://www.pes.edu)
 
 **API Documentation**
 [API](https://jsonplaceholder.typicode.com/)
